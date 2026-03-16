@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>會員登入</title>
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <main class="main-content auth-layout">
+      <section class="card">
+        <h1 class="page-title">會員登入</h1>
+        <p class="page-desc">請輸入帳號密碼，登入會員系統</p>
+
+        <form id="loginForm" class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="email">Email</label>
+            <input
+              class="form-input"
+              id="email"
+              type="email"
+              placeholder="請輸入 email"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="password">密碼</label>
+            <input
+              class="form-input"
+              id="password"
+              type="password"
+              placeholder="請輸入密碼"
+              required
+            >
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">登入</button>
+
+          <div class="btn-row">
+            <a href="./register.html" class="btn btn-secondary btn-sm">前往註冊</a>
+            <a href="./forgot-password.html" class="btn btn-secondary btn-sm">忘記密碼</a>
+          </div>
+        </form>
+
+        <p id="message" class="message"></p>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>會員註冊</title>
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <main class="main-content auth-layout">
+      <section class="card">
+        <h1 class="page-title">會員註冊</h1>
+        <p class="page-desc">建立新帳號後即可登入系統</p>
+
+        <form id="registerForm" class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="name">姓名</label>
+            <input
+              class="form-input"
+              id="name"
+              type="text"
+              placeholder="請輸入姓名"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">Email</label>
+            <input
+              class="form-input"
+              id="email"
+              type="email"
+              placeholder="請輸入 email"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="phone">電話</label>
+            <input
+              class="form-input"
+              id="phone"
+              type="text"
+              placeholder="請輸入電話"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="password">密碼</label>
+            <input
+              class="form-input"
+              id="password"
+              type="password"
+              placeholder="請輸入密碼"
+              required
+            >
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">註冊</button>
+
+          <div class="btn-row">
+            <a href="./login.html" class="btn btn-secondary btn-sm">返回登入</a>
+          </div>
+        </form>
+
+        <p id="message" class="message"></p>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./js/register.js"></script>
+</body>
+</html>

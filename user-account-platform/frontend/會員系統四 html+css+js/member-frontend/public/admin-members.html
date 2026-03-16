@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>管理員會員列表</title>
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="site-header-inner">
+        <div>
+          <div class="site-title">會員管理系統</div>
+          <div class="site-user">管理員後台</div>
+        </div>
+        <button id="logoutBtn" class="btn btn-secondary btn-sm" type="button">登出</button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="card">
+        <div class="top-actions">
+          <div>
+            <h1 class="page-title">管理員會員列表</h1>
+            <p class="page-desc">查詢全部會員、查詢單一會員、停用會員</p>
+          </div>
+
+          <div class="btn-row">
+            <a href="./me.html" class="btn btn-secondary btn-sm">返回會員中心</a>
+          </div>
+        </div>
+
+        <p id="message" class="message"></p>
+      </section>
+
+      <section class="card" style="margin-top: 24px;">
+        <h2 class="page-title" style="font-size: 24px;">查詢單一會員</h2>
+        <p class="page-desc">請輸入會員 Email 查詢詳細資料</p>
+
+        <form id="searchForm" class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="searchEmail">會員 Email</label>
+            <input
+              class="form-input"
+              id="searchEmail"
+              type="email"
+              placeholder="請輸入會員 email"
+              required
+            >
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">查詢會員</button>
+        </form>
+
+        <p id="searchMessage" class="message"></p>
+
+        <div id="detailCard" class="info-grid hidden" style="margin-top: 16px;">
+          <div class="info-card">
+            <div class="info-label">會員 ID</div>
+            <div class="info-value" id="detailIdText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">姓名</div>
+            <div class="info-value" id="detailNameText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">Email</div>
+            <div class="info-value" id="detailEmailText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">電話</div>
+            <div class="info-value" id="detailPhoneText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">角色</div>
+            <div class="info-value" id="detailRoleText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">狀態</div>
+            <div class="info-value" id="detailStatusText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">VIP 狀態</div>
+            <div class="info-value" id="detailVipStatusText">-</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top: 24px;">
+        <h2 class="page-title" style="font-size: 24px;">全部會員列表</h2>
+        <p class="page-desc">目前系統內所有會員</p>
+
+        <p id="tableMessage" class="message"></p>
+
+        <div class="table-wrap">
+          <table class="member-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>姓名</th>
+                <th>Email</th>
+                <th>電話</th>
+                <th>角色</th>
+                <th>狀態</th>
+                <th>VIP</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="memberTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./js/admin-members.js"></script>
+</body>
+</html>

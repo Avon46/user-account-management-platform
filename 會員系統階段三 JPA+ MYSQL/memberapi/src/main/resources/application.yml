@@ -1,0 +1,38 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: member-api
+
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/member_api_db?useSSL=false&serverTimezone=Asia/Taipei&characterEncoding=utf8
+    username: root
+    password: Huan11495858
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: service35922@gmail.com
+    password: "noxn hqhi jcxk egay"
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+jwt:
+  secret: "change-this-to-a-very-long-secret-key-at-least-32-characters"
+  expiration-ms: 86400000
+
+logging:
+  level:
+    root: INFO
+    com.ahuan.memberapi: INFO

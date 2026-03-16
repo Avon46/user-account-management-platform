@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>會員中心</title>
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="site-header-inner">
+        <div>
+          <div class="site-title">會員管理系統</div>
+          <div class="site-user" id="headerUserText">登入中...</div>
+        </div>
+        <button id="logoutBtn" class="btn btn-secondary btn-sm" type="button">登出</button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="card">
+        <div class="top-actions">
+          <div>
+            <h1 class="page-title">會員中心</h1>
+            <p class="page-desc">查看自己的會員資料與可用功能</p>
+          </div>
+
+          <div class="btn-row">
+            <a href="./edit-profile.html" class="btn btn-secondary btn-sm">修改資料</a>
+            <a href="./change-password.html" class="btn btn-secondary btn-sm">修改密碼</a>
+            <a id="adminEntry" href="./admin-members.html" class="btn btn-primary btn-sm hidden">管理員頁面</a>
+          </div>
+        </div>
+
+        <p id="message" class="message"></p>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="info-label">會員 ID</div>
+            <div class="info-value" id="idText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">姓名</div>
+            <div class="info-value" id="nameText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">Email</div>
+            <div class="info-value" id="emailText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">電話</div>
+            <div class="info-value" id="phoneText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">角色</div>
+            <div class="info-value" id="roleText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">狀態</div>
+            <div class="info-value" id="statusText">-</div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-label">VIP 狀態</div>
+            <div class="info-value" id="vipStatusText">-</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./js/me.js"></script>
+</body>
+</html>

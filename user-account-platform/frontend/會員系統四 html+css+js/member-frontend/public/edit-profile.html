@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>修改個人資料</title>
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="site-header-inner">
+        <div>
+          <div class="site-title">會員管理系統</div>
+          <div class="site-user">修改個人資料</div>
+        </div>
+        <button id="logoutBtn" class="btn btn-secondary btn-sm" type="button">登出</button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="card">
+        <h1 class="page-title">修改個人資料</h1>
+        <p class="page-desc">更新自己的姓名與電話</p>
+
+        <form id="editProfileForm" class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="name">姓名</label>
+            <input
+              class="form-input"
+              id="name"
+              type="text"
+              placeholder="請輸入姓名"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="phone">電話</label>
+            <input
+              class="form-input"
+              id="phone"
+              type="text"
+              placeholder="請輸入電話"
+              required
+            >
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">儲存修改</button>
+
+          <div class="btn-row">
+            <a href="./me.html" class="btn btn-secondary btn-sm">返回會員中心</a>
+          </div>
+        </form>
+
+        <p id="message" class="message"></p>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./js/edit-profile.js"></script>
+</body>
+</html>
